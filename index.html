@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MutualFund-Pro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="https://z-cdn-media.chatglm.cn/files/e7f9269c-5071-4888-b928-13453930de9d_WhatsApp%20Image%202025-09-21%20at%2018.49.50_a3dd4809.jpg?auth_key=1789998260-2d400ded9a1d46fca4086100506ea626-0-22e6755a1e7ba3a33c95147bce05938e" alt="FEDF Logo">
+                <h1>MutualFunds</h1>
+            </div>
+            <div class="user-info">
+                <span id="userRole">Welcome, Investor</span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </header>
+
+        <nav class="nav-tabs">
+            <a href="#" class="nav-tab active" data-tab="home">HOME PAGE</a>
+            <a href="#" class="nav-tab" data-tab="about">ABOUT US</a>
+            <a href="#" class="nav-tab" data-tab="registration">USER REGISTRATION</a>
+            <a href="#" class="nav-tab" data-tab="admin">ADMIN PAGE</a>
+            <a href="#" class="nav-tab" data-tab="services">SERVICES</a>
+        </nav>
+
+        <aside class="left-sidebar">
+            <h3>Quick Links</h3>
+            <ul class="sidebar-menu">
+                <li><a href="#"><i class="fas fa-chart-line"></i> Market Trends</a></li>
+                <li><a href="#"><i class="fas fa-piggy-bank"></i> Top Performing Funds</a></li>
+                <li><a href="#"><i class="fas fa-calculator"></i> Investment Calculator</a></li>
+                <li><a href="#"><i class="fas fa-book"></i> Educational Resources</a></li>
+                <li><a href="#"><i class="fas fa-newspaper"></i> Latest News</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <div id="home" class="tab-content active">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Welcome to FEDF Mutual Fund Platform</h2>
+                    </div>
+                    <p>Your comprehensive platform for exploring, comparing, and managing mutual fund investments. Get insights from financial advisors and data analysts to make informed investment decisions.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Upcoming Investment Workshops</h2>
+                    </div>
+                    <table class="fund-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Mode</th>
+                                <th>Track/Specialization</th>
+                                <th>Topic</th>
+                                <th>Expert Speaker</th>
+                                <th>Profile</th>
+                                <th>Register</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Oct 15, 2023</td>
+                                <td>Online</td>
+                                <td>Equity Funds</td>
+                                <td>Long-term Growth Strategies</td>
+                                <td>Dr. Sarah Johnson</td>
+                                <td><img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Expert" class="expert-img"></td>
+                                <td><button class="register-btn">Click Here</button></td>
+                            </tr>
+                            <tr>
+                                <td>Oct 22, 2023</td>
+                                <td>Hybrid</td>
+                                <td>Bond Funds</td>
+                                <td>Fixed Income in Volatile Markets</td>
+                                <td>Prof. Michael Chen</td>
+                                <td><img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Expert" class="expert-img"></td>
+                                <td><button class="register-btn">Click Here</button></td>
+                            </tr>
+                            <tr>
+                                <td>Nov 5, 2023</td>
+                                <td>In-person</td>
+                                <td>Index Funds</td>
+                                <td>Passive Investing for Beginners</td>
+                                <td>Ms. Emily Rodriguez</td>
+                                <td><img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Expert" class="expert-img"></td>
+                                <td><button class="register-btn">Click Here</button></td>
+                            </tr>
+                            <tr>
+                                <td>Nov 12, 2023</td>
+                                <td>Online</td>
+                                <td>International Funds</td>
+                                <td>Global Diversification Strategies</td>
+                                <td>Dr. James Wilson</td>
+                                <td><img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Expert" class="expert-img"></td>
+                                <td><button class="register-btn">Click Here</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="about" class="tab-content">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">About FEDF - PS06</h2>
+                    </div>
+                    <p>FEDF - PS06 is a comprehensive mutual fund information platform designed to help investors make informed decisions. Our platform provides detailed information about fund structures, risk factors, and other elements that influence investment decisions.</p>
+                    
+                    <h3>Our Mission</h3>
+                    <p>To democratize investment knowledge and provide accessible tools for everyone to make smart investment decisions in mutual funds.</p>
+                    
+                    <h3>Our Team</h3>
+                    <p>Our platform is managed by a team of experienced professionals including financial advisors, data analysts, and investment experts who are dedicated to providing accurate and up-to-date information.</p>
+                </div>
+            </div>
+
+            <div id="registration" class="tab-content">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">User Registration</h2>
+                    </div>
+                    
+                    <form class="auth-form">
+                        <h3>Create Your Account</h3>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" name="username" placeholder="Choose a username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Create a password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirm-password">Confirm Password</label>
+                            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Register</button>
+                    </form>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Login</h2>
+                    </div>
+                    
+                    <form class="auth-form">
+                        <h3>Sign In to Your Account</h3>
+                        <div class="form-group">
+                            <label for="login-email">Email</label>
+                            <input type="email" id="login-email" name="login-email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" name="login-password" placeholder="Enter your password" required>
+                        </div>
+                        <button type="submit" class="submit-btn">Login</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="admin" class="tab-content">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Admin Dashboard</h2>
+                    </div>
+                    <p>Welcome to the Admin Dashboard. From here, you can manage the platform, update fund information, and oversee user activities.</p>
+                    
+                    <h3>Quick Actions</h3>
+                    <ul>
+                        <li><a href="#">Manage User Accounts</a></li>
+                        <li><a href="#">Update Fund Information</a></li>
+                        <li><a href="#">Review User Feedback</a></li>
+                        <li><a href="#">Generate Reports</a></li>
+                        <li><a href="#">System Settings</a></li>
+                    </ul>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Platform Statistics</h2>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem;">
+                        <div style="background-color: var(--light-color); padding: 1rem; border-radius: 4px;">
+                            <h4>Total Users</h4>
+                            <p style="font-size: 2rem; font-weight: bold;">1,245</p>
+                        </div>
+                        <div style="background-color: var(--light-color); padding: 1rem; border-radius: 4px;">
+                            <h4>Active Funds</h4>
+                            <p style="font-size: 2rem; font-weight: bold;">87</p>
+                        </div>
+                        <div style="background-color: var(--light-color); padding: 1rem; border-radius: 4px;">
+                            <h4>Workshops</h4>
+                            <p style="font-size: 2rem; font-weight: bold;">24</p>
+                        </div>
+                        <div style="background-color: var(--light-color); padding: 1rem; border-radius: 4px;">
+                            <h4>Monthly Visitors</h4>
+                            <p style="font-size: 2rem; font-weight: bold;">5,678</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="services" class="tab-content">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Our Services</h2>
+                    </div>
+                    
+                    <h3>For Investors</h3>
+                    <ul>
+                        <li>Explore and compare various mutual funds</li>
+                        <li>Manage your investment portfolio</li>
+                        <li>Access real-time market data</li>
+                        <li>Receive personalized investment recommendations</li>
+                    </ul>
+                    
+                    <h3>For Financial Advisors</h3>
+                    <ul>
+                        <li>Provide investment advice to clients</li>
+                        <li>Create educational content on investing</li>
+                        <li>Assist clients in selecting appropriate funds</li>
+                        <li>Monitor client portfolios</li>
+                    </ul>
+                    
+                    <h3>For Data Analysts</h3>
+                    <ul>
+                        <li>Analyze investment trends</li>
+                        <li>Update fund performance data</li>
+                        <li>Generate detailed reports</li>
+                        <li>Identify market opportunities</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <aside class="right-sidebar">
+            <h3>User Roles</h3>
+            <ul class="sidebar-menu">
+                <li><a href="#"><i class="fas fa-user-shield"></i> Admin</a></li>
+                <li><a href="#"><i class="fas fa-user"></i> Investor</a></li>
+                <li><a href="#"><i class="fas fa-user-tie"></i> Financial Advisor</a></li>
+                <li><a href="#"><i class="fas fa-chart-bar"></i> Data Analyst</a></li>
+            </ul>
+            
+            <h3 style="margin-top: 1.5rem;">Market News</h3>
+            <ul class="sidebar-menu">
+                <li><a href="#">Global Markets Rally</a></li>
+                <li><a href="#">New Fund Launches</a></li>
+                <li><a href="#">Regulatory Updates</a></li>
+                <li><a href="#">Economic Indicators</a></li>
+            </ul>
+        </aside>
+
+        <footer class="footer">
+            <p>&copy; 2023 FEDF - PS06 Mutual Fund Information Platform. All rights reserved.</p>
+            <p>Designed to help investors make informed decisions.</p>
+        </footer>
+    </div>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
